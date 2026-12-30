@@ -1,0 +1,89 @@
+
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Header */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main Grid Container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Book Cards */
+.book-card {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px gray;
+}
+
+/* Book Images */
+.book-card img {
+    width: 150px;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* Book Heading */
+.book-card h2 {
+    font-size: 20px;
+}
+
+/* Book Price */
+.book-card p {
+    color: green;
+}
+
+/* Buy Button */
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Tablet Screen */
+@media (max-width: 992px) {
+    header {
+        background-color: green;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+    header {
+        background-color: darkred;
+    }
+
+    .container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* Footer */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
